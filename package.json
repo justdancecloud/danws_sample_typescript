@@ -1,0 +1,21 @@
+{
+  "name": "danws-sample-typescript",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sample demonstrating dan-websocket in all 4 server modes",
+  "scripts": {
+    "start": "tsx src/all-modes.ts",
+    "smoke": "tsx src/all-modes.ts --exit"
+  },
+  "dependencies": {
+    "dan-websocket": "^2.4.5",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.12.0",
+    "@types/ws": "^8.5.10",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
